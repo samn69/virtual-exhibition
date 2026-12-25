@@ -83,7 +83,7 @@ function show(newExhibition, { keepPlace = false } = {}) {
   walker.place(place || museum.start);
   if (place) { walker.pitch = place.pitch; walker.apply(); }
   currentZone = null; shownFloors = '';
-  document.title = `${exhibition.title} · Virtual Exhibition`;
+  document.title = exhibition.title;
   fillRoomsMenu();
 }
 function hangPhotos() {

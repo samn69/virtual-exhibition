@@ -7,8 +7,11 @@ export const MAX_PER_ROOM = 16;   // a room holds 1 to 8 photos in one row, up t
 const MAX_FLOORS = 8;
 const PLAQUE_FIELDS = ['title', 'year', 'description', 'place', 'camera', 'lens', 'settings'];
 
-// spelling mistakes in the exhibition file, shown corrected (saving a photo or room in Edit then keeps it)
+// names in the exhibition file that are shown differently: the first title and subtitle, and spelling
+// mistakes (saving them in Edit then keeps the new ones)
 const CORRECTIONS = {
+  'My Exhibition': 'A Virtual Walk Through My World',
+  'A virtual photo gallery': 'Photographs from Iran to Trieste, 2014–2026',
   'Paints photpgraphy': 'Paintings Photography',
   'Sprited away': 'Spirited Away',
   'No Country for the Old Man': 'No Country for Old Men',
@@ -42,7 +45,7 @@ export function normalizeExhibition(data) {
     const parts = Math.max(1, Math.ceil(photos.length / MAX_PER_ROOM)); // a full room continues in the next one
     for (let k = 0; k < parts; k++) rooms.push({ name: k ? `${name} (${k + 1})` : name, photos: photos.slice(k * MAX_PER_ROOM, (k + 1) * MAX_PER_ROOM) });
   }
-  return finish(text(data?.title) || 'My Exhibition', text(data?.subtitle), rooms, Number.parseInt(data?.floors, 10));
+  return finish(corrected(text(data?.title) || 'My Exhibition'), corrected(text(data?.subtitle)), rooms, Number.parseInt(data?.floors, 10));
 }
 
 // Every floor has 8 rooms. "floors" asks for a number of floors; there are always enough for
