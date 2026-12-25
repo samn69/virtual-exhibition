@@ -186,7 +186,7 @@ dialog.visitors h3 { font-size: 15px; font-weight: normal; color: var(--gold); m
 .tour-play { background: var(--gold); color: #1d1712; border: none; border-radius: 999px; padding: 11px 22px; font-size: 16px; box-shadow: 0 4px 14px rgba(0,0,0,0.5); white-space: nowrap; }
 .tour-start { display: flex; gap: 10px; }
 .tour-short { background: var(--panel); color: var(--gold); border: 1px solid rgba(217,187,114,0.6); }
-@media (max-width: 480px) { .tour-play { font-size: 15px; padding: 11px 16px; } }
+@media (max-width: 480px) { .tour-start { gap: 6px; } .tour-play { font-size: 14px; padding: 11px 13px; } }
 .tour-start[hidden], .tour-controls[hidden] { display: none; }
 .tour-controls { display: flex; flex-direction: column; align-items: center; gap: 8px; }
 .tour-info { font-size: 14px; color: var(--gold); background: rgba(11,9,8,0.62); padding: 5px 14px; border-radius: 999px; max-width: calc(100vw - 32px); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; text-shadow: 0 1px 2px #000; }

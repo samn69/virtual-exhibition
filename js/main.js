@@ -85,6 +85,7 @@ function show(newExhibition, { keepPlace = false } = {}) {
   currentZone = null; shownFloors = '';
   document.title = exhibition.title;
   fillRoomsMenu();
+  tour.ui(); // the tours' lengths depend on the photos
 }
 function hangPhotos() {
   artworks = new Artworks(museum, exhibition, {

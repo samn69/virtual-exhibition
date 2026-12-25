@@ -18,6 +18,9 @@ const TURN = 3.2;        // how quickly the view turns to where it's going
 const LOOK_AHEAD = 1.4;  // metres: look this far along the way
 const CELL = 0.25;       // the route-finding grid, in metres
 
+// how long a tour takes at normal speed, walking included (measured: 65 photos 26 min, 11 photos 6 min)
+const minutes = (photos, short) => Math.max(1, Math.round(photos * (short ? 0.54 : 0.4)));
+
 const smooth = t => t * t * (3 - 2 * t);
 const clamp01 = t => Math.min(1, Math.max(0, t));
 const angleDiff = (a, b) => Math.atan2(Math.sin(b - a), Math.cos(b - a));
@@ -331,9 +334,11 @@ export class Tour {
     this.keepScreenOn();
     document.body.classList.toggle('touring', touring);
     document.body.classList.toggle('tour-on', touring || !!this.saved); // playing, or paused part-way
+    const all = this.artworks()?.items || [];
+    const time = short => (all.length ? ` · ${minutes(short ? highlights(all).length : all.length, short)} min` : '');
     $('tourStart').hidden = touring;
-    $('tourPlay').textContent = this.saved ? '▶ Resume tour' : '▶ Full tour';
-    $('tourShort').textContent = this.saved && this.short ? 'Full tour' : this.saved ? 'Short tour' : '▶ Short tour · 6 min';
+    $('tourPlay').textContent = this.saved ? '▶ Resume tour' : `▶ Full tour${time(false)}`;
+    $('tourShort').textContent = this.saved && this.short ? 'Full tour' : this.saved ? 'Short tour' : `▶ Short tour${time(true)}`;
     $('tourControls').hidden = !touring;
     $('tourSpeed').textContent = SPEEDS[this.speed].name;
     const item = this.item;
