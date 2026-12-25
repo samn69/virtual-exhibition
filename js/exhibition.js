@@ -11,8 +11,9 @@ const PLAQUE_FIELDS = ['title', 'year', 'description', 'place', 'camera', 'lens'
 // mistakes (saving them in Edit then keeps the new ones)
 const CORRECTIONS = {
   'My Exhibition': 'A Virtual Walk Through My World',
-  'A virtual photo gallery': 'Photographs from Iran to Trieste, 2014–2026',
+  'A virtual photo gallery': '', // no small line on the sign
   'Paints photpgraphy': 'Paintings Photography',
+  'LUXUR': 'LUXOR',
   'Sprited away': 'Spirited Away',
   'No Country for the Old Man': 'No Country for Old Men',
 };
