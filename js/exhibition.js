@@ -7,6 +7,14 @@ export const MAX_PER_ROOM = 16;   // a room holds 1 to 8 photos in one row, up t
 const MAX_FLOORS = 8;
 const PLAQUE_FIELDS = ['title', 'year', 'description', 'place', 'camera', 'lens', 'settings'];
 
+// spelling mistakes in the exhibition file, shown corrected (saving a photo or room in Edit then keeps it)
+const CORRECTIONS = {
+  'Paints photpgraphy': 'Paintings Photography',
+  'Sprited away': 'Spirited Away',
+  'No Country for the Old Man': 'No Country for Old Men',
+};
+const corrected = value => (Object.hasOwn(CORRECTIONS, value) ? CORRECTIONS[value] : value);
+
 const text = value => (typeof value === 'string' ? value.trim() : typeof value === 'number' ? String(value) : '');
 
 function normalizePhoto(photo) {
@@ -16,6 +24,7 @@ function normalizePhoto(photo) {
     aspect: Number(photo.aspect) > 0 ? Number(photo.aspect) : null,
   };
   for (const field of PLAQUE_FIELDS) out[field] = text(photo[field]);
+  out.title = corrected(out.title);
   out.year ||= text(photo.date);            // older exhibition files
   out.description ||= text(photo.caption);
   // where to load it from
@@ -29,7 +38,7 @@ export function normalizeExhibition(data) {
   const rooms = [];
   for (const room of Array.isArray(data?.rooms) ? data.rooms : []) {
     const photos = (Array.isArray(room?.photos) ? room.photos : []).filter(photo => photo && typeof photo === 'object').map(normalizePhoto);
-    const name = text(room?.name) || `Room ${rooms.length + 1}`;
+    const name = corrected(text(room?.name)) || `Room ${rooms.length + 1}`;
     const parts = Math.max(1, Math.ceil(photos.length / MAX_PER_ROOM)); // a full room continues in the next one
     for (let k = 0; k < parts; k++) rooms.push({ name: k ? `${name} (${k + 1})` : name, photos: photos.slice(k * MAX_PER_ROOM, (k + 1) * MAX_PER_ROOM) });
   }
