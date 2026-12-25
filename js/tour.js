@@ -5,7 +5,9 @@
 // ⏸, or any touch on the gallery, stops it where it is. ▶ then carries on from that photo, or
 // from the start of the room the visitor has walked into since. A fresh visit starts from the
 // beginning (or from the room the visitor is standing in).
+// The short tour is the same walk with one photo from each room (js/highlights.js).
 import { EYE, HALL_HALF } from './constants.js';
+import { highlights } from './highlights.js';
 
 const $ = id => document.getElementById(id);
 const SPEEDS = [{ name: 'Slow', seconds: 7 }, { name: 'Normal', seconds: 5 }, { name: 'Fast', seconds: 3 }];
@@ -179,6 +181,7 @@ export class Tour {
     Object.assign(this, { camera, walker, closeup, museum, artworks, closeFull, isFull, banner });
     this.playing = false;
     this.saved = null;     // { room, index } of the photo the tour is at, once it has started
+    this.short = false;    // the short tour, or all the photos
     this.phase = 'leave';
     this.timer = 0;
     this.legs = [];
@@ -186,7 +189,8 @@ export class Tour {
     this.speed = Math.max(0, SPEEDS.findIndex(s => s.name === localStorage.getItem(SPEED_KEY)));
     if (!localStorage.getItem(SPEED_KEY)) this.speed = 1;
 
-    $('tourPlay').onclick = () => this.play();
+    $('tourPlay').onclick = () => { if (!this.saved) this.short = false; this.play(); };
+    $('tourShort').onclick = () => this.other();
     $('tourPause').onclick = () => this.pause();
     $('tourPrev').onclick = () => this.skip(-1);
     $('tourNext').onclick = () => this.skip(1);
@@ -223,7 +227,7 @@ export class Tour {
   }
 
   get seconds() { return SPEEDS[this.speed].seconds; }
-  list() { return this.artworks()?.items || []; } // in visiting order: room by room, photo by photo
+  list() { const items = this.artworks()?.items || []; return this.short ? highlights(items) : items; } // in visiting order: room by room, photo by photo
   indexOf(key) {
     const list = this.list();
     if (!key) return -1;
@@ -231,6 +235,17 @@ export class Tour {
     return at >= 0 ? at : list.findIndex(i => i.room > key.room || (i.room === key.room && i.index > key.index));
   }
   get item() { return this.list()[this.indexOf(this.saved)] || null; }
+
+  // the second button: the short tour, or while a tour is paused, the other kind from here on
+  other() {
+    const from = this.saved;
+    this.short = from ? !this.short : true;
+    if (from) {
+      const at = this.indexOf(from);
+      if (at >= 0) this.go(at); else this.saved = null; // past the short tour's last photo: from the beginning
+    }
+    this.play();
+  }
 
   play() {
     const list = this.list();
@@ -316,12 +331,16 @@ export class Tour {
     this.keepScreenOn();
     document.body.classList.toggle('touring', touring);
     document.body.classList.toggle('tour-on', touring || !!this.saved); // playing, or paused part-way
-    $('tourPlay').hidden = touring;
-    $('tourPlay').textContent = this.saved ? '▶ Resume tour' : '▶ Guided tour';
+    $('tourStart').hidden = touring;
+    $('tourPlay').textContent = this.saved ? '▶ Resume tour' : '▶ Full tour';
+    $('tourShort').textContent = this.saved && this.short ? 'Full tour' : this.saved ? 'Short tour' : '▶ Short tour · 6 min';
     $('tourControls').hidden = !touring;
     $('tourSpeed').textContent = SPEEDS[this.speed].name;
     const item = this.item;
-    if (item) {
+    if (item && this.short) {
+      const list = this.list();
+      $('tourInfo').textContent = `${this.museum().rooms[item.room]?.name || `Room ${item.room + 1}`} · ${list.indexOf(item) + 1} of ${list.length}`;
+    } else if (item) {
       const inRoom = this.list().filter(i => i.room === item.room);
       $('tourInfo').textContent = `${this.museum().rooms[item.room]?.name || `Room ${item.room + 1}`} · ${inRoom.indexOf(item) + 1} of ${inRoom.length}`;
     }

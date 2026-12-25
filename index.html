@@ -5,6 +5,16 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
   <meta name="theme-color" content="#1a1512">
   <title>Virtual Exhibition</title>
+  <!-- the picture and text shown under the link in WhatsApp, Telegram and others -->
+  <meta name="description" content="Walk through a virtual museum and see my photographs on its walls.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://samn69.github.io/virtual-exhibition/">
+  <meta property="og:title" content="Virtual Exhibition">
+  <meta property="og:description" content="Walk through a virtual museum and see my photographs on its walls.">
+  <meta property="og:image" content="https://samn69.github.io/virtual-exhibition/assets/preview.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="icon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
   <script type="importmap">
@@ -96,7 +106,10 @@
 
   <!-- the guided tour: walks round the gallery by itself, photo by photo -->
   <div id="tourDock" class="tour-dock">
-    <button id="tourPlay" class="tour-play" type="button">▶ Guided tour</button>
+    <div id="tourStart" class="tour-start">
+      <button id="tourPlay" class="tour-play" type="button">▶ Full tour</button>
+      <button id="tourShort" class="tour-play tour-short" type="button">▶ Short tour · 6 min</button>
+    </div>
     <div id="tourControls" class="tour-controls" hidden>
       <div id="tourInfo" class="tour-info" aria-live="polite"></div>
       <div class="tour-buttons">
