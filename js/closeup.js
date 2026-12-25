@@ -77,6 +77,15 @@ export class Closeup {
     this.onChange(this.item);
   }
 
+  // the screen changed shape (a phone turned) or the photo got a new frame: stand in the right spot again
+  refit() {
+    if (!this.item?.group) return;
+    const pose = this.reading ? this.labelPose(this.item) : this.poseFor(this.item);
+    if (this.tween) { this.tween.to = pose; return; } // still on the way there
+    this.camera.position.copy(pose.position);
+    this.camera.quaternion.copy(pose.quaternion);
+  }
+
   glideTo(pose, onDone) {
     this.tween = { from: { position: this.camera.position.clone(), quaternion: this.camera.quaternion.clone() }, to: pose, t: 0, onDone };
   }

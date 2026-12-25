@@ -13,6 +13,7 @@ const MAX_SIDE = isTouch ? 1024 : 1600;
 const FULL_SIDE = isTouch ? 2560 : 4096;
 const CONCURRENT = 3;
 const PLAQUE = { w: 0.42, h: 0.56 };
+const RETRY_SECONDS = [5, 15, 45, 120, 300]; // a photo that didn't load is tried again after these waits
 
 // downloaded photos, kept for a while so a gallery rebuilt after an edit doesn't fetch them again
 // (and so full screen shows the copy a close look already fetched); full-size photos are big,
@@ -128,13 +129,16 @@ function plaqueTexture(number, photo) {
 }
 
 export class Artworks {
-  constructor(museum, exhibition, { onBusy, envMap } = {}) {
+  constructor(museum, exhibition, { onBusy, onRecovered, envMap } = {}) {
     this.envMap = envMap;
     this.onBusy = onBusy || (() => {});
+    this.onRecovered = onRecovered || (() => {}); // a photo that hadn't loaded is there after all
     this.items = [];
     this.queue = [];
     this.running = 0;
     this.disposed = false;
+    this.onOnline = () => { for (const item of this.items) if (item.failed) { item.tries = 0; this.retry(item); } };
+    addEventListener('online', this.onOnline);
     museum.rooms.forEach((room, r) => {
       const photos = exhibition.rooms[r].photos, slots = room.slotsFor(photos.length);
       photos.forEach((photo, index) => {
@@ -154,7 +158,7 @@ export class Artworks {
     for (const item of this.items) {
       const d = distance(item);
       if (d <= radius && item.state === 'idle') { item.state = 'queued'; this.queue.push(item); }
-      else if (d > radius + 1 && item.state === 'queued') item.state = 'idle';
+      else if (d > radius + 1 && item.state === 'queued') { if (item.failed) this.unload(item); else item.state = 'idle'; }
       else if (d > radius + 1 && item.state === 'loaded') this.unload(item);
     }
     this.queue = this.queue.filter(item => item.state === 'queued');
@@ -171,6 +175,21 @@ export class Artworks {
     }
     this.report();
   }
+  // a photo that couldn't be loaded, once more (its stand-in stays up meanwhile)
+  retry(item) {
+    clearTimeout(item.retryTimer);
+    if (this.disposed || !item.failed || item.state !== 'loaded') return;
+    item.state = 'queued';
+    this.queue.push(item);
+    this.pump();
+  }
+  retryLater(item) {
+    const seconds = RETRY_SECONDS[item.tries || 0];
+    if (!seconds) return;
+    item.tries = (item.tries || 0) + 1;
+    clearTimeout(item.retryTimer);
+    item.retryTimer = setTimeout(() => this.retry(item), seconds * 1000);
+  }
   report() { this.onBusy(this.running + this.queue.length); }
 
   async load(item) {
@@ -180,25 +199,36 @@ export class Artworks {
       canvas = item.photo.url ? await photoCanvas(item.photo.url, MAX_SIDE, item.photo.backupUrls?.[item.photo.url]) : placeholderCanvas(item.room * 20 + item.index, item.photo.aspect || [1.5, 0.75, 1.33, 1, 0.8][item.index % 5]);
     } catch (error) {
       console.warn('Could not load photo', item.photo.url, error);
-      canvas = placeholderCanvas(item.index, 1.33, "Couldn't load this photo");
+      canvas = placeholderCanvas(item.index, item.photo.aspect || 1.33, "Couldn't load this photo");
       failed = true;
     }
     if (this.disposed) return;
+    if (failed) this.retryLater(item);
+    if (failed && item.failed && item.texture) { item.state = 'loaded'; return; } // the stand-in is already up
+    const recovered = !failed && item.failed;
     item.canvas = canvas;
     item.failed = failed;
+    if (!failed) item.tries = 0;
+    item.texture?.dispose();
     const texture = new THREE.CanvasTexture(canvas);
     texture.colorSpace = THREE.SRGBColorSpace;
     texture.anisotropy = 4;
-    if (!item.group) this.build(item, canvas.width / canvas.height);
+    const aspect = canvas.width / canvas.height;
+    // the frame was made for the stand-in, and the photo has another shape: make it again
+    if (item.group && Math.abs(item.aspect / aspect - 1) > 0.02) this.takeDown(item);
+    if (!item.group) this.build(item, aspect);
     item.texture = texture;
     item.state = 'loaded';
     if (item.fullTexture) return; // a close look is already showing the full-size copy
     item.mesh.material.map = texture;
     item.mesh.material.color.set('#ffffff');
     item.mesh.material.needsUpdate = true;
+    if (recovered) this.onRecovered(item);
   }
 
   unload(item) {
+    clearTimeout(item.retryTimer);
+    item.failed = false; item.tries = 0;
     this.releaseFull(item);
     item.texture?.dispose();
     item.texture = null; item.canvas = null;
@@ -293,7 +323,7 @@ export class Artworks {
       x0: Math.min(-outerW / 2, px - PLAQUE.w / 2), x1: Math.max(outerW / 2, px + PLAQUE.w / 2),
       y0: Math.min(-outerH / 2, py - PLAQUE.h / 2), y1: Math.max(outerH / 2, py + PLAQUE.h / 2) + 0.12,
     };
-    Object.assign(item, { group, mesh: photo, plaque, hits: [frame, mount, photo, plaque], bounds });
+    Object.assign(item, { group, aspect, mesh: photo, plaque, hits: [frame, mount, photo, plaque], bounds });
   }
 
   // take every photo off the walls (when the gallery changes)
@@ -302,15 +332,22 @@ export class Artworks {
     this.queue = [];
     for (const item of this.items) {
       item.texture?.dispose(); item.fullTexture?.dispose();
-      if (!item.group) continue;
-      item.group.removeFromParent();
-      item.group.traverse(object => {
-        object.geometry?.dispose();
-        if (object.material && !Array.isArray(object.material) && !object.material.userData.shared && object.material !== mountMaterial && object.material !== brassMaterial) {
-          if (object.material.map && object.material.map !== glowTexture) object.material.map.dispose();
-          object.material.dispose();
-        }
-      });
+      clearTimeout(item.retryTimer);
+      this.takeDown(item);
     }
+    removeEventListener('online', this.onOnline);
+  }
+  // one photo, its frame, light and plaque
+  takeDown(item) {
+    if (!item.group) return;
+    item.group.removeFromParent();
+    item.group.traverse(object => {
+      object.geometry?.dispose();
+      if (object.material && !Array.isArray(object.material) && !object.material.userData.shared && object.material !== mountMaterial && object.material !== brassMaterial) {
+        if (object.material.map && object.material.map !== glowTexture) object.material.map.dispose();
+        object.material.dispose();
+      }
+    });
+    item.group = null; item.mesh = null; item.plaque = null;
   }
 }

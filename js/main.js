@@ -7,6 +7,7 @@ import { decorate } from './decor.js';
 import { Sky } from './sky.js';
 import { loadExhibition, normalizeExhibition } from './exhibition.js';
 import { manifestId, readPublicManifest } from './drive.js';
+import { keepSpare, readSpare } from './spare.js';
 import { Closeup } from './closeup.js';
 import { Editor } from './editor.js';
 import { Music } from './music.js';
@@ -86,7 +87,11 @@ function show(newExhibition, { keepPlace = false } = {}) {
   fillRoomsMenu();
 }
 function hangPhotos() {
-  artworks = new Artworks(museum, exhibition, { envMap: reflections, onBusy: count => { $('loading').hidden = count === 0; } });
+  artworks = new Artworks(museum, exhibition, {
+    envMap: reflections,
+    onBusy: count => { $('loading').hidden = count === 0; },
+    onRecovered: item => { if (closeup.item === item) { closeup.refit(); artworks.loadFull(item); } },
+  });
 }
 // after an edit: only the photos changed (quick), or names too (the whole building is rebuilt)
 function apply(newExhibition, { rebuild = 'photos' } = {}) {
@@ -205,6 +210,7 @@ const closeup = new Closeup({ camera, walker, overlay: $('closeup'), artworks: (
   $('closeupLeft').disabled = !item || item.index === 0;
   $('closeupRight').disabled = !item || item.index === exhibition.rooms[item.room].photos.length - 1;
 } });
+addEventListener('resize', () => closeup.refit()); // after resize() above
 $('closeupClose').onclick = () => closeup.close();
 $('closeupLabel').onclick = () => closeup.toggleLabel();
 
@@ -295,7 +301,14 @@ async function firstExhibition() {
   if (params.has('exhibition')) return loadExhibition(params.get('exhibition'));
   const id = manifestId();
   if (id) {
-    try { return normalizeExhibition(await readPublicManifest(id)); } catch (error) {
+    try {
+      const data = await readPublicManifest(id);
+      keepSpare(data);
+      return normalizeExhibition(data);
+    } catch (error) {
+      console.warn(error);
+      const spare = await readSpare(); // Google is blocking or down: the last known list of photos
+      if (spare) return normalizeExhibition(spare);
       $('error').textContent = `${error.message}. Showing the sample gallery.`;
       $('error').hidden = false;
     }

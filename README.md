@@ -41,6 +41,8 @@ In the owner's Google Drive, in a folder called **Virtual Exhibition**: two copi
 
 The gallery only has access to files it created itself (Google's `drive.file` permission), never the rest of the Drive. `js/config.js` holds the Google sign-in ID, the API key (restricted to this site and the Drive API) and the id of `virtual-exhibition.json`. Without that id, visitors see the sample exhibition below.
 
+If Drive can't be reached (Google sometimes blocks a network for a while), visitors get a spare copy of the list: the one their browser saw last, or `exhibition-spare.json` in this repo, whichever is newer (`js/spare.js`). Update that file now and then after adding or removing photos.
+
 `?mockdrive` (with `?edit`) tries the editing without Google, keeping everything in the page until it's reloaded.
 
 ## Music

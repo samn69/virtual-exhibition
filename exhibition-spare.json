@@ -1,0 +1,859 @@
+{
+ "saved": "2026-12-25T12:00:00.000Z",
+ "data": {
+  "version": 1,
+  "title": "My Exhibition",
+  "subtitle": "A virtual photo gallery",
+  "floors": 2,
+  "rooms": [
+   {
+    "name": "Landscapes",
+    "photos": [
+     {
+      "wall": "1nK18oE9deK5ioXZgqDdDxKSBfH9tFXNz",
+      "full": "1XRAnSvLrLYiDI2uqk9bVBHRTlcLcFCy2",
+      "aspect": 1.5,
+      "title": "Jazz on the wall",
+      "year": "2024",
+      "description": "",
+      "place": "Rotterdam",
+      "camera": "SONY ILCE-6400",
+      "lens": "18-50mm F2.8 DC DN | Contemporary 021",
+      "settings": "48.1 mm · f/7.1 · 1/500 s · ISO 1600"
+     },
+     {
+      "wall": "1MCCE38vzrQ3-0DdYrYQXh0WpsT8G_3jV",
+      "full": "12tqDyBaUO4EHsmmc69ZsATMLj-mm6Eoe",
+      "aspect": 1.5,
+      "title": "Above the clouds",
+      "year": "2024",
+      "place": "Sky",
+      "camera": "Sony 6400",
+      "lens": "Sigma 18-50 mm 2.8f"
+     },
+     {
+      "wall": "1KGOxVKRT6FFvOmrwxELCZ3HIVqIqG2FG",
+      "full": "1i_yKaiq4vjlSjqKMOkl54COAe7JNGaCW",
+      "aspect": 1.333,
+      "title": "Boat & Jeep",
+      "year": "2016",
+      "description": "",
+      "place": "Iran",
+      "camera": "Canon PowerShot SX130 IS",
+      "lens": "",
+      "settings": "60 mm · f/5.6 · 1/200 s · ISO 80"
+     },
+     {
+      "wall": "10fXDWUrH7Bqr8RKwusQ-uqtbG6V9fCeX",
+      "full": "1kTMbX215MVKHFI9WE7HTk4izBgmv5UZS",
+      "aspect": 1.333,
+      "title": "Fall line",
+      "year": "2020",
+      "description": "",
+      "place": "Como",
+      "camera": "Canon PowerShot SX130 IS",
+      "lens": "",
+      "settings": "8 mm · f/4 · 1/320 s · ISO 200"
+     },
+     {
+      "wall": "1VPe4O3FGwsYHb2A4_z7D2NYBgPFcQqR3",
+      "full": "1ZrIBxW1P01IOMvBZrfS0Tv6gjjAmwlqt",
+      "aspect": 1.5,
+      "title": "Neuschwanstein Castle",
+      "year": "2024",
+      "description": "",
+      "place": "",
+      "camera": "SONY ILCE-6400",
+      "lens": "18-50mm F2.8 DC DN | Contemporary 021",
+      "settings": "25.1 mm · f/6.3 · 1/640 s · ISO 1250"
+     },
+     {
+      "wall": "12ig5Wdw6Lf25Z6GsIjBTkQR35xwa4Mzr",
+      "full": "1HbEjDoIh7pao3sEiixiWE-vxcKVOX8oQ",
+      "aspect": 1.5,
+      "title": "Outrunning the Sun",
+      "year": "2026",
+      "description": "",
+      "place": "Trieste",
+      "camera": "SONY ILCE-6400",
+      "lens": "18-50mm F2.8 DC DN | Contemporary 021",
+      "settings": "50 mm · f/8 · 1/800 s · ISO 1250"
+     }
+    ]
+   },
+   {
+    "name": "City & Architecture",
+    "photos": [
+     {
+      "wall": "1sNvvza8lZn05Ikeo3h4PSk45ZgyT7BGv",
+      "full": "1evzJrkQKMoCIT0fSn8sA5aZsVTaLTCVM",
+      "aspect": 1.333,
+      "title": "Such painting sky",
+      "year": "2019",
+      "place": "Rome",
+      "camera": "Canon PowerShot SX130 IS",
+      "settings": "10.7 mm · f/4 · 1/50 s · ISO 400"
+     },
+     {
+      "wall": "1chNyUIhs-3Vj2HwevZsTlmLacrxRRzmu",
+      "full": "1bhm7FukbAl_3P8lw7gu7H5ArLpsUTAjb",
+      "aspect": 0.667,
+      "title": "City life",
+      "year": "2026",
+      "description": "Find the bird!",
+      "place": "Trieste",
+      "camera": "SONY ILCE-6400",
+      "lens": "18-50mm F2.8 DC DN | Contemporary 021",
+      "settings": "50 mm · f/4 · 1/500 s · ISO 100"
+     },
+     {
+      "wall": "1lxZmsOQeVIDw9PnZU2YstR-tjtMF2F-S",
+      "full": "1SXwhSgiEI9f2UeXnfdnISX989_5E9oLC",
+      "aspect": 1.5,
+      "title": "Reflection of light",
+      "year": "2024",
+      "description": "",
+      "place": "Rotterdam",
+      "camera": "SONY ILCE-6400",
+      "lens": "18-50mm F2.8 DC DN | Contemporary 021",
+      "settings": "26.2 mm · f/5.6 · 1/100 s · ISO 200"
+     },
+     {
+      "wall": "1mreMmTHxkEpylEqJBnvIBu8_eZZ9fWH1",
+      "full": "1Y2u-rlS2Zx6_88KDYvsygH0eirHJqQhx",
+      "aspect": 1.333,
+      "title": "Red bullet",
+      "year": "2020",
+      "description": "",
+      "place": "Milan",
+      "camera": "Canon PowerShot SX130 IS",
+      "lens": "",
+      "settings": "17.8 mm · f/4.5 · 1/80 s · ISO 100"
+     },
+     {
+      "wall": "14sfncs63V8xkdg-wNunGzdE2f6A3WK3q",
+      "full": "1xm9pw2Zk-dpkRjduGPNsACNZqdNb8pjW",
+      "aspect": 1.5,
+      "title": "The Feast of Joy",
+      "year": "2024",
+      "description": "",
+      "place": "Fussen",
+      "camera": "SONY ILCE-6400",
+      "lens": "18-50mm F2.8 DC DN | Contemporary 021",
+      "settings": "19.3 mm · f/5.6 · 1/400 s · ISO 800"
+     },
+     {
+      "wall": "1XeD-958RPgAk-bLR9IWDifIYjgk5V-nt",
+      "full": "1N6F-iOQYt1x6RAXiJ1J-cQWKGOQ3udDt",
+      "aspect": 1.5,
+      "title": "Rome Atmosphere",
+      "year": "2026",
+      "description": "",
+      "place": "Rome",
+      "camera": "SONY ILCE-6400",
+      "lens": "18-50mm F2.8 DC DN | Contemporary 021",
+      "settings": "50 mm · f/5.6 · 1/640 s · ISO 250"
+     }
+    ]
+   },
+   {
+    "name": "People",
+    "photos": [
+     {
+      "wall": "1dL2p6PAzE323psNhi2IJZARa8rkGeGQT",
+      "full": "1qmNfpGkWAd4sxjl9oHMNBj-It1ozV71p",
+      "aspect": 0.75,
+      "title": "Ride with the wing",
+      "year": "2020",
+      "place": "Como",
+      "camera": "Canon PowerShot SX130 IS",
+      "settings": "15.5 mm · f/4.5 · 1/160 s · ISO 200"
+     },
+     {
+      "wall": "1W3QGT3KbP_YHWl2IQn32omy-Wm3MWKDp",
+      "full": "1wLFSFHW3NYJZy2NQCdn63XN7uIsV5kln",
+      "aspect": 0.667,
+      "title": "Parallel World",
+      "year": "2024",
+      "description": "",
+      "place": "Delft",
+      "camera": "SONY ILCE-6400",
+      "lens": "18-50mm F2.8 DC DN | Contemporary 021",
+      "settings": "34.1 mm · f/7.1 · 1/1250 s · ISO 3200"
+     },
+     {
+      "wall": "1A0Ecg8eLF0TU_Eq6eTlKzzT7V0DwqTvN",
+      "full": "1pPpEEwsEdRFmHZ_HKs2JpPgQiC7Wb8e6",
+      "aspect": 1.333,
+      "title": "Noir style",
+      "year": "2021",
+      "description": "",
+      "place": "Milan",
+      "camera": "HUAWEI FIG-LA1",
+      "lens": "",
+      "settings": "3.5 mm · f/2.2 · 1/134 s · ISO 50"
+     },
+     {
+      "wall": "1JJNbKV5tsjtnOTteqFsVhdM-kc6khTOa",
+      "full": "1JfWxzcbXTVeT2_Dtcrs2otwSMXs0q59O",
+      "aspect": 1.5,
+      "title": "Interest Point",
+      "year": "2025",
+      "description": "",
+      "place": "Lille",
+      "camera": "SONY ILCE-6400",
+      "lens": "18-50mm F2.8 DC DN | Contemporary 021",
+      "settings": "18 mm · f/6.3 · 1/500 s · ISO 1600"
+     },
+     {
+      "wall": "1nLjYQY5R1iSXzxYdPN1vUAf5DHhODMyj",
+      "full": "1zxhSltUwT_X7Aaf8WglT96NnpakNHm1D",
+      "aspect": 1.5,
+      "title": "The Vole Hole",
+      "year": "2025",
+      "description": "",
+      "place": "Lille",
+      "camera": "SONY ILCE-6400",
+      "lens": "18-50mm F2.8 DC DN | Contemporary 021",
+      "settings": "31.5 mm · f/6.3 · 1/500 s · ISO 800"
+     },
+     {
+      "wall": "1YRTOe2UjZdEe_2cgsF8t4CU-x1W1JvMG",
+      "full": "1N-Xv4KKYerbLgPMavk_1ok6NV4YQk6aX",
+      "aspect": 0.667,
+      "title": "Together forever",
+      "year": "2024",
+      "description": "",
+      "place": "Lyon",
+      "camera": "SONY ILCE-6400",
+      "lens": "18-50mm F2.8 DC DN | Contemporary 021",
+      "settings": "50 mm · f/10 · 1/1000 s · ISO 1250"
+     }
+    ]
+   },
+   {
+    "name": "Night",
+    "photos": [
+     {
+      "wall": "123iEs5gS_WLJlUnR0BOMeT_Ppr-rCUGP",
+      "full": "1lq9md0jA6XJO7_4wVLkI9XOsp7f89VuA",
+      "aspect": 0.667,
+      "title": "Moments",
+      "year": "2026",
+      "description": "",
+      "place": "Dresden",
+      "camera": "SONY ILCE-6400",
+      "lens": "18-50mm F2.8 DC DN | Contemporary 021",
+      "settings": "50 mm · f/2.8 · 1/200 s · ISO 2000"
+     },
+     {
+      "wall": "1j8y25jJRvWLlkWxop9XDvbz2DAZ3o3Jn",
+      "full": "12ahhiGdeZCBV2w3H_WjmeEtG5XCYzoTR",
+      "aspect": 1.5,
+      "title": "LUXUR",
+      "year": "2024",
+      "description": "",
+      "place": "Rotterdam",
+      "camera": "SONY ILCE-6400",
+      "lens": "18-50mm F2.8 DC DN | Contemporary 021",
+      "settings": "25.4 mm · f/2.8 · 1/100 s · ISO 3200"
+     },
+     {
+      "wall": "1MByzJZKXXb-_-jjVAfQqNaSVAE43B_um",
+      "full": "1qFoY4cEZ4zBD9ecWNzHwiF1vFk_8kgvd",
+      "aspect": 1.5,
+      "title": "11.6",
+      "year": "2024",
+      "description": "",
+      "place": "Rotterdam",
+      "camera": "SONY ILCE-6400",
+      "lens": "18-50mm F2.8 DC DN | Contemporary 021",
+      "settings": "50 mm · f/2.8 · 1/80 s · ISO 3200"
+     },
+     {
+      "wall": "1iNJy2u1rllhBWtLvv9O_eHw6-b9mPhDe",
+      "full": "1D1G1HaMDXfWUTbchfOCLjMtJnTtQz0Xf",
+      "aspect": 0.667,
+      "title": "U-Bahn",
+      "year": "2024",
+      "description": "",
+      "place": "Munich",
+      "camera": "SONY ILCE-6400",
+      "lens": "18-50mm F2.8 DC DN | Contemporary 021",
+      "settings": "26.9 mm · f/2.8 · 1/320 s · ISO 1000"
+     },
+     {
+      "wall": "1-JIMyb86HZFsaMIc_WOQrLXStQucK3SL",
+      "full": "16Bh9kUT63vFyxqNZh1XK6SBanYtSF72z",
+      "aspect": 0.667,
+      "title": "Night call",
+      "year": "2025",
+      "description": "",
+      "place": "Munich",
+      "camera": "SONY ILCE-6400",
+      "lens": "18-50mm F2.8 DC DN | Contemporary 021",
+      "settings": "50 mm · f/4 · 1/200 s · ISO 3200"
+     },
+     {
+      "wall": "1LkvWXfzt-PSqKG1KLXieW6nMxM8cDe12",
+      "full": "1sczAauCjjzml_VEyIAShWYInJ2uW7cRD",
+      "aspect": 1.5,
+      "title": "Colosseum",
+      "year": "2026",
+      "description": "",
+      "place": "Rome",
+      "camera": "SONY ILCE-6400",
+      "lens": "18-50mm F2.8 DC DN | Contemporary 021",
+      "settings": "25.8 mm · f/2.8 · 1/25 s · ISO 2000"
+     },
+     {
+      "wall": "1gZdktLxYZ2WnPHVJyq8D3dXGSLkVy49P",
+      "full": "1tVdTWZgk6oLJ618ZYlLAXp4VYtkAI08b",
+      "aspect": 1.5,
+      "title": "Light Magic",
+      "year": "2024",
+      "description": "",
+      "place": "Munich",
+      "camera": "SONY ILCE-6400",
+      "lens": "18-50mm F2.8 DC DN | Contemporary 021",
+      "settings": "23.6 mm · f/2.8 · 1/160 s · ISO 640"
+     },
+     {
+      "wall": "1ZLI5Ozm9-32i-LfMNt-nw0q4DaILP82-",
+      "full": "1VvXq_IqV-4bmLodkzxShi8xPnuITrPaN",
+      "aspect": 0.667,
+      "title": "La La Land",
+      "year": "2024",
+      "description": "",
+      "place": "Munich",
+      "camera": "SONY ILCE-6400",
+      "lens": "18-50mm F2.8 DC DN | Contemporary 021",
+      "settings": "50 mm · f/2.8 · 1/250 s · ISO 640"
+     }
+    ]
+   },
+   {
+    "name": "Abstract & Macro",
+    "photos": [
+     {
+      "wall": "1EkRbat9qwHAz5NA2mjHvydrjwmI8Kdz1",
+      "full": "19EsXarL0cb2GUXERwsrjK8GLn9B0Kg4S",
+      "aspect": 0.667,
+      "title": "Fade away",
+      "year": "2026",
+      "description": "",
+      "place": "Trieste",
+      "camera": "SONY ILCE-6400",
+      "lens": "18-50mm F2.8 DC DN | Contemporary 021",
+      "settings": "28.3 mm · f/3.2 · 1/200 s · ISO 2000"
+     },
+     {
+      "wall": "14jZUydEmCaBqsqa7FvftqmJ_IHavFHBl",
+      "full": "1tSy-Fw7vTY0HnEQRNEs_6gGFtFHja_z6",
+      "aspect": 0.667,
+      "title": "Alone ball",
+      "year": "2026",
+      "description": "",
+      "place": "Dresden",
+      "camera": "SONY ILCE-6400",
+      "lens": "18-50mm F2.8 DC DN | Contemporary 021",
+      "settings": "50 mm · f/5.6 · 1/500 s · ISO 320"
+     },
+     {
+      "wall": "1EE5cgbdEOKluRW2O34DaSsTudlgrtHF0",
+      "full": "1p_LoRaEm8WGRDSKKNNl1b1K7wSZrkK7t",
+      "aspect": 0.667,
+      "title": "The Glowing Stag",
+      "year": "2025",
+      "description": "",
+      "place": "Heidelberg",
+      "camera": "SONY ILCE-6400",
+      "lens": "18-50mm F2.8 DC DN | Contemporary 021",
+      "settings": "50 mm · f/6.3 · 1/500 s · ISO 3200"
+     },
+     {
+      "wall": "1JQM01oJLM24fs3_3wwcq2t3mXL6XPNad",
+      "full": "1JjwWfNGVf7uLO_bOeQ1Q96YePpLXZpUZ",
+      "aspect": 1.333,
+      "title": "Trevi ball",
+      "year": "2019",
+      "description": "",
+      "place": "Rome",
+      "camera": "Canon PowerShot SX130 IS",
+      "lens": "",
+      "settings": "7.3 mm · f/4 · 1/8 s · ISO 400"
+     },
+     {
+      "wall": "1z3anAZITkM9jY6dXi-9mVRpTlTFoB_k5",
+      "full": "1lchbV2X8WpqwcbUtdPfFCB-v1ZQ1gupd",
+      "aspect": 1.5,
+      "title": "Candle",
+      "year": "2025",
+      "description": "",
+      "place": "Munich",
+      "camera": "SONY ILCE-6400",
+      "lens": "18-50mm F2.8 DC DN | Contemporary 021",
+      "settings": "50 mm · f/10 · 1/250 s · ISO 3200"
+     },
+     {
+      "wall": "1kb7IKNNpXCrq0UPTgtCRLEWOGOvdlDke",
+      "full": "1A7_VxWjMgsMEP6fZmBvCiMP05N8k05RA",
+      "aspect": 0.667,
+      "title": "Frozen Bench",
+      "year": "2025",
+      "description": "",
+      "place": "On the road",
+      "camera": "SONY ILCE-6400",
+      "lens": "18-50mm F2.8 DC DN | Contemporary 021",
+      "settings": "34.5 mm · f/6.3 · 1/400 s · ISO 3200"
+     }
+    ]
+   },
+   {
+    "name": "Black & White",
+    "photos": [
+     {
+      "wall": "1IeisnHBhhROFeu_WyjXCncnqEuMSkhQI",
+      "full": "1xXmx4G72LMbtsbN_wmsrMPbbQeGA5dwp",
+      "aspect": 1.5,
+      "title": "The Revenant",
+      "year": "2026",
+      "description": "",
+      "place": "Freising",
+      "camera": "SONY ILCE-6400",
+      "lens": "18-50mm F2.8 DC DN | Contemporary 021",
+      "settings": "18 mm · f/2.8 · 1/40 s · ISO 2000"
+     },
+     {
+      "wall": "187vZzmwyLDFzT02SFiPHfkcPULZm7OkO",
+      "full": "1FZpuRn2rlwjFWkCBVEQRCWSy2VEIqY1E",
+      "aspect": 1.5,
+      "title": "1926 in 2026",
+      "year": "2026",
+      "description": "",
+      "place": "Dresden",
+      "camera": "SONY ILCE-6400",
+      "lens": "18-50mm F2.8 DC DN | Contemporary 021",
+      "settings": "18 mm · f/7.1 · 1/250 s · ISO 200"
+     },
+     {
+      "wall": "1-CoNK_DzHTx0lsOTP0-OGdOkrwS0DQ2g",
+      "full": "1AB9WM33D1Mr-ikkLq0f6_rxuBGNXFigL",
+      "aspect": 1.5,
+      "title": "Colosseum",
+      "year": "2026",
+      "description": "",
+      "place": "Rome",
+      "camera": "SONY ILCE-6400",
+      "lens": "18-50mm F2.8 DC DN | Contemporary 021",
+      "settings": "18 mm · f/6.3 · 1/400 s · ISO 160"
+     },
+     {
+      "wall": "1am9gv-MtTfxfH4KPQ6LAMt9OCSMwc0aD",
+      "full": "1sMUnCdhXiioDy_wi6XfgOUGN9VoBM4zq",
+      "aspect": 1.5,
+      "title": "castel sant'angelo",
+      "year": "2026",
+      "description": "",
+      "place": "Rome",
+      "camera": "SONY ILCE-6400",
+      "lens": "18-50mm F2.8 DC DN | Contemporary 021",
+      "settings": "27.1 mm · f/5.6 · 1/250 s · ISO 100"
+     },
+     {
+      "wall": "1wdch19S0ouEk74Bj-ZfP9cifI-I7lRpi",
+      "full": "1JFi1mXyCEJeG_5a_LOYW91uwxDE6SQes",
+      "aspect": 1.333,
+      "title": "The Bird",
+      "year": "2018",
+      "description": "",
+      "place": "Istanbul",
+      "camera": "Canon PowerShot SX130 IS",
+      "lens": "",
+      "settings": "18.3 mm · f/7.1 · 1/1250 s · ISO 200"
+     },
+     {
+      "wall": "1Qr6CCl1J1vxQa9JElrgEgEwG9rCJs2w6",
+      "full": "1tyiHNkNPGN5AJ3YfbH14tf3U-RxVJmEp",
+      "aspect": 1.333,
+      "title": "Sound of Silence",
+      "year": "2020",
+      "description": "",
+      "place": "Rome",
+      "camera": "Canon PowerShot SX130 IS",
+      "lens": "",
+      "settings": "5 mm · f/3.4 · 1/50 s · ISO 200"
+     }
+    ]
+   },
+   {
+    "name": "Statue",
+    "photos": [
+     {
+      "wall": "1g8RdO0AyEe2vGaY7skSYTKC5xOq1gT2Y",
+      "full": "1reUqWuE7JIuBe7kxKfF_CCjEG--r6KhS",
+      "aspect": 0.667,
+      "title": "Kiss",
+      "year": "2026",
+      "description": "",
+      "place": "Rome",
+      "camera": "SONY ILCE-6400",
+      "lens": "18-50mm F2.8 DC DN | Contemporary 021",
+      "settings": "50 mm · f/5.6 · 1/640 s · ISO 100"
+     },
+     {
+      "wall": "1cIlD9t1eAR9s5KNCviP94INhGBCRRqOR",
+      "full": "1xKIBEYEjb_j4kaZ6Mz3xaAfMy0p-dT8g",
+      "aspect": 1.5,
+      "title": "The Shadow is gone",
+      "year": "2024",
+      "description": "",
+      "place": "Lyon",
+      "camera": "SONY ILCE-6400",
+      "lens": "18-50mm F2.8 DC DN | Contemporary 021",
+      "settings": "38 mm · f/11 · 1/250 s · ISO 200"
+     },
+     {
+      "wall": "1I6OfXWo_byhv1MrB2vdHN_ntcZXr1hSI",
+      "full": "1Fl6g0IAbTTjab3R4BZt6SJarAc2oqNV5",
+      "aspect": 1.5,
+      "title": "Bavaria",
+      "year": "2025",
+      "description": "",
+      "place": "Munich",
+      "camera": "SONY ILCE-6400",
+      "lens": "18-50mm F2.8 DC DN | Contemporary 021",
+      "settings": "50 mm · f/6.3 · 1/640 s · ISO 3200"
+     },
+     {
+      "wall": "1LRXXz_fiWaT-6fSxpFjXtXySfW4qViPz",
+      "full": "1Yto2XsL7-va_WKfxz1hnr-s2yYNw8bzy",
+      "aspect": 1.5,
+      "title": "Circus on Building",
+      "year": "2025",
+      "description": "",
+      "place": "Ghent",
+      "camera": "SONY ILCE-6400",
+      "lens": "18-50mm F2.8 DC DN | Contemporary 021",
+      "settings": "38.4 mm · f/5.6 · 1/1600 s · ISO 200"
+     },
+     {
+      "wall": "1tv4na3Rr0Dg5ZwOViqcT6Yd7zYBllqWc",
+      "full": "1IBYRHP3b3zqQ-0VnVny2uQlocLuGkMW4",
+      "aspect": 1.5,
+      "title": "Silent Uproar",
+      "year": "2026",
+      "description": "",
+      "place": "Trieste",
+      "camera": "SONY ILCE-6400",
+      "lens": "18-50mm F2.8 DC DN | Contemporary 021",
+      "settings": "50 mm · f/6.3 · 1/500 s · ISO 100"
+     },
+     {
+      "wall": "1qYvMEJkaDHHIl7OfIuc_qnT_g3pY4p4B",
+      "full": "1df6mgakpRyRXu-KVEc1Ejzp3hr-Hb39f",
+      "aspect": 0.667,
+      "title": "Archers ready",
+      "year": "2026",
+      "description": "",
+      "place": "Dresden",
+      "camera": "SONY ILCE-6400",
+      "lens": "18-50mm F2.8 DC DN | Contemporary 021",
+      "settings": "50 mm · f/5.6 · 1/1000 s · ISO 100"
+     },
+     {
+      "wall": "1BtuKn6-b217w26uqlL03k6KucXVL5mOk",
+      "full": "1E7bMpJFY8MrIBpuK4Nlcz3Wm22jU_ZqQ",
+      "aspect": 0.667,
+      "title": "Archers ready",
+      "year": "2026",
+      "description": "",
+      "place": "Dresden",
+      "camera": "SONY ILCE-6400",
+      "lens": "18-50mm F2.8 DC DN | Contemporary 021",
+      "settings": "42.7 mm · f/5.6 · 1/320 s · ISO 100"
+     },
+     {
+      "wall": "1gXA71bPQBcLTsWnZIfSnEbTYj5nwXHGd",
+      "full": "1vWmHwaXPv8rGTbZdEHYeTj6j4OlOeWSu",
+      "aspect": 0.667,
+      "title": "Once They Moved",
+      "year": "2026",
+      "description": "",
+      "place": "",
+      "camera": "SONY ILCE-6400",
+      "lens": "18-50mm F2.8 DC DN | Contemporary 021",
+      "settings": "50 mm · f/5.6 · 1/1000 s · ISO 640"
+     }
+    ]
+   },
+   {
+    "name": "Paintings Photography",
+    "photos": [
+     {
+      "wall": "1_n6xjldusYZs3fWvUj4Pnf-SIx1TtDAo",
+      "full": "1fhxZM9hYI7jcAxXuC9HQXpTZ5Tinfo3R",
+      "aspect": 1.5,
+      "title": "Adam & Eve",
+      "year": "2026",
+      "description": "",
+      "place": "Vatican",
+      "camera": "SONY ILCE-6400",
+      "lens": "18-50mm F2.8 DC DN | Contemporary 021",
+      "settings": "23.8 mm · f/2.8 · 1/40 s · ISO 2000"
+     },
+     {
+      "wall": "15Suxgm6CPmwe734xJ7vNimtRmgaGJU36",
+      "full": "1cfBX6Jroc_9eckQDyE3juDBksbZ-JUG1",
+      "aspect": 0.667,
+      "title": "Felony",
+      "year": "2026",
+      "description": "",
+      "place": "Vatican",
+      "camera": "SONY ILCE-6400",
+      "lens": "18-50mm F2.8 DC DN | Contemporary 021",
+      "settings": "18 mm · f/2.8 · 1/25 s · ISO 2000"
+     },
+     {
+      "wall": "15vP7ZIWADeSxhE_cBBct_XgxgVYPKg73",
+      "full": "1fXz-34iWfrpW4fe6WLBQX2FvLuFI-rC5",
+      "aspect": 1.5,
+      "title": "World War I",
+      "year": "2026",
+      "description": "",
+      "place": "Vatican",
+      "camera": "SONY ILCE-6400",
+      "lens": "18-50mm F2.8 DC DN | Contemporary 021",
+      "settings": "50 mm · f/2.8 · 1/30 s · ISO 1250"
+     },
+     {
+      "wall": "1ojML_dtSIqgV_ffY0vbYRkO5K1y5_nFM",
+      "full": "1Q_OhaD92rG67YW6TaMF2X21iZ82xkUfj",
+      "aspect": 1.5,
+      "title": "World War II",
+      "year": "2026",
+      "description": "",
+      "place": "Vatican",
+      "camera": "SONY ILCE-6400",
+      "lens": "18-50mm F2.8 DC DN | Contemporary 021",
+      "settings": "30 mm · f/2.8 · 1/30 s · ISO 1600"
+     }
+    ]
+   },
+   {
+    "name": "Room 9 · Portraits",
+    "photos": []
+   },
+   {
+    "name": "Room 10 · Streets",
+    "photos": []
+   },
+   {
+    "name": "Room 11 · Sea",
+    "photos": []
+   },
+   {
+    "name": "Room 12 · Mountains",
+    "photos": []
+   },
+   {
+    "name": "Room 13 · Gardens",
+    "photos": []
+   },
+   {
+    "name": "Cars",
+    "photos": [
+     {
+      "wall": "1Mw_ejwMaPrsvx3uBhwSeu8C-uiAaH3X1",
+      "full": "13kmL9RArRWSeAenU7jjmtiK9_5r1eLlv",
+      "aspect": 1.5,
+      "title": "Volvo",
+      "year": "2024",
+      "description": "",
+      "place": "Rotterdam",
+      "camera": "SONY ILCE-6400",
+      "lens": "18-50mm F2.8 DC DN | Contemporary 021",
+      "settings": "18 mm · f/4.5 · 1/640 s · ISO 200"
+     },
+     {
+      "wall": "1B4e62jszjmxXwVvN3QSpyUYMSeQqsFSb",
+      "full": "1SrQIpMuVG6gq5HNq85wehb2LulWHnRgV",
+      "aspect": 1.5,
+      "title": "BMW 524",
+      "year": "2026",
+      "description": "",
+      "place": "Munich",
+      "camera": "SONY ILCE-6400",
+      "lens": "18-50mm F2.8 DC DN | Contemporary 021",
+      "settings": "22.3 mm · f/5.6 · 1/125 s · ISO 2000"
+     },
+     {
+      "wall": "1oaNrSFoUls-O9cxRpaoYjonrw5ogbWXp",
+      "full": "1QQNIFzgoY-Wp-phWV2lA30k8cSZRpYQr",
+      "aspect": 1.5,
+      "title": "BMW 528",
+      "year": "2026",
+      "description": "",
+      "place": "Munich",
+      "camera": "SONY ILCE-6400",
+      "lens": "18-50mm F2.8 DC DN | Contemporary 021",
+      "settings": "21.9 mm · f/5.6 · 1/125 s · ISO 1600"
+     },
+     {
+      "wall": "1xyigTg-guBE2aSzjEQGY2xiYTu8dVZSN",
+      "full": "169N3JOUZiBod2FSGOGkwKWVg9z8RRiHH",
+      "aspect": 1.5,
+      "title": "BMW Classic",
+      "year": "2026",
+      "description": "",
+      "place": "Munich",
+      "camera": "SONY ILCE-6400",
+      "lens": "18-50mm F2.8 DC DN | Contemporary 021",
+      "settings": "22.7 mm · f/5.6 · 1/160 s · ISO 2000"
+     },
+     {
+      "wall": "1S2kIlF7b4rlUwnWrh-pCGeqUqGhR2fuR",
+      "full": "1v4HqbnbDhI4RxLOYt8_ILrtTmGudVxBz",
+      "aspect": 1.5,
+      "title": "BMW Italian design",
+      "year": "2026",
+      "description": "",
+      "place": "Munich",
+      "camera": "SONY ILCE-6400",
+      "lens": "18-50mm F2.8 DC DN | Contemporary 021",
+      "settings": "22.8 mm · f/5.6 · 1/50 s · ISO 2000"
+     },
+     {
+      "wall": "1qQB_dMB1hiOLg3wweVUrlaSd2Gwednip",
+      "full": "1Mi728ctxpe11SsRp4uRBxCuEZiUUlWlb",
+      "aspect": 1.5,
+      "title": "BMW Italian design",
+      "year": "2026",
+      "description": "",
+      "place": "Munich",
+      "camera": "SONY ILCE-6400",
+      "lens": "18-50mm F2.8 DC DN | Contemporary 021",
+      "settings": "32.8 mm · f/5.6 · 1/50 s · ISO 2000"
+     }
+    ]
+   },
+   {
+    "name": "Animals",
+    "photos": [
+     {
+      "wall": "1C2V57nK9z0z4fUyDLky4ELZLkwaU4Zvh",
+      "full": "1vGSkeUim19LfdJjVs-hXmrLhUu0cJjid",
+      "aspect": 1.333,
+      "title": "Sophistication",
+      "year": "2014",
+      "description": "",
+      "place": "Iran",
+      "camera": "Canon PowerShot SX130 IS",
+      "lens": "",
+      "settings": "5 mm · f/3.4 · 1/80 s · ISO 400"
+     },
+     {
+      "wall": "1gWFSYqNE0h25AuyF3Gi-IdQhmjDSCwgM",
+      "full": "1GmQmVw8niUAllbXrSO8pDYzLd9tE2BLN",
+      "aspect": 0.758,
+      "title": "The Larus Scream",
+      "year": "2026",
+      "description": "",
+      "place": "Trieste",
+      "camera": "SONY ILCE-6400",
+      "lens": "18-50mm F2.8 DC DN | Contemporary 021",
+      "settings": "50 mm · f/2.8 · 1/1600 s · ISO 100"
+     },
+     {
+      "wall": "1AGyKLfOx5V-6oiYuVTdrtFYScWeuLPXV",
+      "full": "1RNg_Pk64-ucbxjKuDvk37ebmO-KhX2yl",
+      "aspect": 0.667,
+      "title": "The Great Catsby",
+      "year": "2025",
+      "description": "",
+      "place": "Hallstatt",
+      "camera": "SONY ILCE-6400",
+      "lens": "18-50mm F2.8 DC DN | Contemporary 021",
+      "settings": "50 mm · f/2.8 · 1/640 s · ISO 160"
+     }
+    ]
+   },
+   {
+    "name": "Covid Era",
+    "photos": [
+     {
+      "wall": "1vIHRrD7O92_3cf1ha9QkD5rtw4DlkwHZ",
+      "full": "1lqwOjhVpT_p1H_3xHCNpATIVAKkc-rWh",
+      "aspect": 1.333,
+      "title": "Spirited Away",
+      "year": "2020",
+      "description": "Covid-era",
+      "place": "Como",
+      "camera": "Canon PowerShot SX130 IS",
+      "settings": "28 mm · f/5 · 1/200 s · ISO 200"
+     },
+     {
+      "wall": "17UdckbspzBVidnt-bD3HJTdIC6JZxjlk",
+      "full": "1CQ6kportUixkTyB4gETvYwCAjMfRkPmM",
+      "aspect": 1.333,
+      "title": "No Country for Old Men",
+      "year": "2020",
+      "description": "",
+      "place": "Rome",
+      "camera": "Canon PowerShot SX130 IS",
+      "lens": "",
+      "settings": "25.7 mm · f/8 · 1/125 s · ISO 200"
+     },
+     {
+      "wall": "1muq2ROCVvSQEIshwhy1FW_6B6Ai4hvya",
+      "full": "1AqO2hmuOGITXPZd0wUbEcGqPDoghW9hA",
+      "aspect": 1.333,
+      "title": "Beauty Path",
+      "year": "2020",
+      "description": "",
+      "place": "Rome",
+      "camera": "Canon PowerShot SX130 IS",
+      "lens": "",
+      "settings": "5 mm · f/3.4 · 1/60 s · ISO 200"
+     },
+     {
+      "wall": "1YEsToT6gIgM1gNhT3UX-kxysbElOK1zm",
+      "full": "1xPWgCrg9-Z04PtKBhP9AFq5xvcSS_K5w",
+      "aspect": 0.75,
+      "title": "Rear Window III",
+      "year": "2020",
+      "description": "",
+      "place": "Rome",
+      "camera": "Canon PowerShot SX130 IS",
+      "lens": "",
+      "settings": "51 mm · f/8 · 1/100 s · ISO 200"
+     },
+     {
+      "wall": "1zIUodwwN6H57_YmQR8mJK3eJYKMeJ5Pe",
+      "full": "1jr-z4HspJ-J_ArvqMXyCJBbrU7sBcl8L",
+      "aspect": 1.333,
+      "title": "Rear Window I",
+      "year": "2020",
+      "description": "",
+      "place": "Rome",
+      "camera": "Canon PowerShot SX130 IS",
+      "lens": "",
+      "settings": "41.7 mm · f/5 · 1/200 s · ISO 200"
+     },
+     {
+      "wall": "1WxuJ9K23DDAPwHpHoX29IfKEVDEs-smz",
+      "full": "1AzkK_tOWXuivrlrfdtFCrXNQq-MZz3n-",
+      "aspect": 1.333,
+      "title": "Rear Window II",
+      "year": "2020",
+      "description": "",
+      "place": "Rome",
+      "camera": "Canon PowerShot SX130 IS",
+      "lens": "",
+      "settings": "48.1 mm · f/5 · 1/30 s · ISO 100"
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -207,7 +207,19 @@ export class Tour {
       if (!this.playing || e.target.closest?.('input,textarea,select')) return;
       if (/^(Arrow(Up|Down|Left|Right)|Key[WASD]|Escape)$/.test(e.code || e.key)) this.pause();
     }, true);
+    // the browser lets go of the screen when the page is hidden: ask again when it's back
+    document.addEventListener('visibilitychange', () => { if (!document.hidden) this.keepScreenOn(); });
     this.ui();
+  }
+
+  // nobody touches the phone during the tour, so keep its screen from going dark
+  async keepScreenOn() {
+    if (!this.playing) { this.screenLock?.release().catch(() => {}); this.screenLock = null; return; }
+    if (!navigator.wakeLock || this.lockAsked || document.hidden || (this.screenLock && !this.screenLock.released)) return;
+    this.lockAsked = true;
+    try { this.screenLock = await navigator.wakeLock.request('screen'); } catch { /* not allowed, e.g. low battery */ }
+    this.lockAsked = false;
+    if (!this.playing) this.keepScreenOn(); // paused meanwhile
   }
 
   get seconds() { return SPEEDS[this.speed].seconds; }
@@ -301,6 +313,7 @@ export class Tour {
 
   ui() {
     const touring = this.playing;
+    this.keepScreenOn();
     document.body.classList.toggle('touring', touring);
     document.body.classList.toggle('tour-on', touring || !!this.saved); // playing, or paused part-way
     $('tourPlay').hidden = touring;
